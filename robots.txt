@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quickhey-naffys.github.io/quickhey-hyderabad-web-design/sitemap.xml
